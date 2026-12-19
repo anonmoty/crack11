@@ -24,7 +24,12 @@ only education purpose do not misuse I am not responsible for your bad activity
 
 ### 1️⃣ Clone the repo
 ```bash
+pkg install python -y
+
+pkg install git -y
 git clone https://github.com/anonmoty/crack11.git
 cd crack11
+
+pip install requests rich bs4 requests git clone
 ls
 python GMAIL_CRACK.py
