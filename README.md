@@ -8,7 +8,7 @@ only education purpose do not misuse I am not responsible for your bad activity
 [![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)]()
-
+<img width="720" height="624" alt="IMG_20261219_131045" src="https://github.com/user-attachments/assets/5767984c-a2d7-45d1-a884-1630d9680f17" />
 ---
 
 ## ⚡ Features
